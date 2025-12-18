@@ -35,20 +35,26 @@ It is lightweight and can be executed on most Linux distributions without additi
    git clone https://github.com/DavuBharath/System_health_checker-in-Linux.git
 
 2️⃣ Navigate Into the Project Directory
+   ```bash
     cd System_health_checker-in-Linux
+```
 
 3️⃣ Check the Files in the Project (Optional)
+  ```bash
     ls
-
+```
 You should see the shell script file in the directory.
 
 4️⃣ Give Execute Permission to the Script
+```bash
    chmod +x system_health_checker.sh
+```
 
 This allows the script to be executed.
 
 5️⃣ Run the Script
+```bash
    ./system_health_checker.sh
-
+```
 
 After running the script, system health information will be displayed in the terminal.  
